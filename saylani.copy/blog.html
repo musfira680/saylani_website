@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saylani</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet" />
+
+</head>
+
+<body>
+    <section class="sub-header">
+        <nav>
+            <a href="main.html"><img src="https://forms.saylanimit.com/static/media/logo.22bf709605809177256c.png"
+                    alt="logo"></a>
+            <div class="nav-links" id="navLinks">
+                <i class="ri-skip-right-line" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="main.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="course.html">COURSES</a></li>
+                    <li><a href="blog.html">BLOGS</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+
+            </div>
+            <i class="ri-menu-line" onclick="showMenu()"></i>
+        </nav>
+        <h1>Our Certification & Online Programs For 2025</h1>
+
+    </section>
+    <section class="blog-content">
+        <div class="blog-left">
+            <img src="https://images.pexels.com/photos/2292837/pexels-photo-2292837.jpeg">
+            <h2>Our Certification & Online Programs For 2025</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ullam eveniet illum doloremque quae incidunt
+                laboriosam quas cupiditate quaerat deleniti sapiente.</p> <br>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Minima consequuntur maxime dolorem nobis rerum
+                voluptatibus neque ex quod, necessitatibus minus. Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequuntur inventore cum aut ullam cupiditate quidem aliquam nisi eius excepturi dolores.</p> <br>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Distinctio minus facilis tempore doloribus
+                consectetur, corporis labore. Voluptatibus repellendus reprehenderit quam! Lorem, ipsum dolor sit amet consectetur adipisicing elit. Odit, tempore?</p>
+        </div>
+        <div class="blog-right">
+            <h3>Post Categories</h3>
+            <div>
+                <span>Generative ai</span>
+                <span>21</span>
+            </div>
+            <div>
+                <span>Agno Agent</span>
+                <span>28</span>
+            </div>
+            <div>
+                <span>GSAP</span>
+                <span>15</span>
+            </div>
+            <div>
+                <span>Cloud Data</span>
+                <span>21</span>
+            </div>
+            <div>
+                <span>Cyber secrity</span>
+                <span>20</span>
+            </div>
+        </div>
+        <div class="comment-box">
+            <h3>Leave a Comment</h3>
+            <form class="comment-form">
+                <input type="text" placeholder="Enter Name">
+                <input type="email" placeholder="Enter Email" >
+                <textarea rows="5" placeholder="Your comment">
+                </textarea>
+                <button type="submit" class="hero-btn red-btn">POST COMMENT</button>
+            </form>
+        </div>
+    </section>
+
+
+
+
+
+    <section class="footer">
+        <h4>About Us</h4>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dicta debitis inventore exercitationem ipsa tempora
+            officiis beatae fugiat excepturi ex. <br> Illum non dolorem voluptates qui numquam.</p>
+        <div class="icon">
+            <i class="ri-twitter-line"></i>
+            <i class="ri-instagram-line"></i>
+            <i class="ri-linkedin-fill"></i>
+            <i class="ri-facebook-circle-line"></i>
+        </div>
+    </section>
+
+
+
+
+    <script>
+        var navLinks = document.getElementById('navLinks');
+
+        function showMenu() {
+            navLinks.style.right = "0";
+        }
+        function hideMenu() {
+            navLinks.style.right = "-200px";
+        }
+    </script>
+
+</body>
+
+</html>

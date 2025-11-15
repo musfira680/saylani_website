@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saylani</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet" />
+
+</head>
+
+<body>
+    <section class="sub-header">
+        <nav>
+            <a href="main.html"><img src="https://forms.saylanimit.com/static/media/logo.22bf709605809177256c.png"
+                    alt="logo"></a>
+            <div class="nav-links" id="navLinks">
+                <i class="ri-skip-right-line" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="main.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="course.html">COURSES</a></li>
+                    <li><a href="blog.html">BLOGS</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+
+            </div>
+            <i class="ri-menu-line" onclick="showMenu()"></i>
+        </nav>
+        <h1>Our Courses</h1>
+
+    </section>
+   <section class="course">
+        <h1>Courses We Offer</h1>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quos, dolor!</p>
+        <div class="row">
+            <div class="course-col">
+                <h3>WebDevelopment</h3>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Error voluptatibus laudantium hic quisquam
+                    eos magnam?</p>
+            </div>
+            <div class="course-col">
+                <h3>GameDevelopment</h3>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Error voluptatibus laudantium hic quisquam
+                    eos magnam?</p>
+            </div>
+            <div class="course-col">
+                <h3>Agentic AI</h3>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Error voluptatibus laudantium hic quisquam
+                    eos magnam?</p>
+            </div>
+        </div>
+    </section>
+    <section class="facilities">
+        <h1>Our Facilities</h1>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Delectus, tempore.</p>
+        <div class="row">
+            <div class="facilities-col">
+                <img src="https://images.pexels.com/photos/3747511/pexels-photo-3747511.jpeg">
+                <h3>World Class Library</h3>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Enim eum architecto sunt sed dolore
+                    mollitia.</p>
+            </div>
+            <div class="facilities-col">
+                <img src="https://images.pexels.com/photos/3465604/pexels-photo-3465604.jpeg">
+                <h3>Best Cafeteria</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Unde dolore eos libero deserunt enim at.</p>
+            </div>
+            <div class="facilities-col">
+                <img src="https://images.pexels.com/photos/399187/pexels-photo-399187.jpeg">
+                <h3>Largest Playground</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat impedit fuga, ad facilis repudiandae
+                    voluptatibus?</p>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+    <section class="footer">
+        <h4>About Us</h4>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dicta debitis inventore exercitationem ipsa tempora
+            officiis beatae fugiat excepturi ex. <br> Illum non dolorem voluptates qui numquam.</p>
+        <div class="icon">
+            <i class="ri-twitter-line"></i>
+            <i class="ri-instagram-line"></i>
+            <i class="ri-linkedin-fill"></i>
+            <i class="ri-facebook-circle-line"></i>
+        </div>
+    </section>
+
+
+
+
+    <script>
+        var navLinks = document.getElementById('navLinks');
+
+        function showMenu() {
+            navLinks.style.right = "0";
+        }
+        function hideMenu() {
+            navLinks.style.right = "-200px";
+        }
+    </script>
+
+</body>
+
+</html>

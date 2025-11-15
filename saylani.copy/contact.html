@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saylani</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet" />
+
+</head>
+
+<body>
+    <section class="sub-header">
+        <nav>
+            <a href="main.html"><img src="https://forms.saylanimit.com/static/media/logo.22bf709605809177256c.png"
+                    alt="logo"></a>
+            <div class="nav-links" id="navLinks">
+                <i class="ri-skip-right-line" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="main.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="course.html">COURSES</a></li>
+                    <li><a href="blog.html">BLOGS</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+
+            </div>
+            <i class="ri-menu-line" onclick="showMenu()"></i>
+        </nav>
+        <h1>Contact Us</h1>
+
+    </section>
+    <section class="location">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d904.5746108342496!2d67.02171621962252!3d24.921901064843404!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb33ffdb9bc51b1%3A0x69e88f9daff82122!2sPaposh%20Mega%20Mall!5e0!3m2!1sen!2s!4v1763016640150!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+    </section>
+    <section class="contact-us">
+        <div class="row">
+            <div class="contact-col">
+                <div>
+                    <i class="ri-building-fill"></i>
+                    <span>
+                        <h5>XYZ Road, ABC Building</h5>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Repudiandae, numquam.</p>
+                    </span>
+                </div>
+                <div>
+                    <i class="ri-phone-line"></i>
+                    <span>
+                        <h5>+92 2342367917</h5>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Repudiandae, numquam.</p>
+                    </span>
+                </div>
+                <div>
+                    <i class="ri-mail-line"></i>
+                    <span>
+                        <h5>xya090@gmail.com</h5>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Repudiandae, numquam.</p>
+                    </span>
+                </div>
+
+            </div>
+            <div class="contact-col">
+
+                <form action="form handeler .php" method="post">
+                    <input type="text" name="name" placeholder="Enter your name" required>
+                    <input type="email" name="email" placeholder="Enter email address" required>
+                    <input type="text" name="subject" placeholder="Enter your subject" required>
+                    <textarea rows="8" name="message" placeholder="Message" required></textarea>
+                    <button class="hero-btn red-btn">Send Message</button>
+
+                </form>
+                
+            </div>
+        </div>
+    </section>
+
+
+
+    <section class="footer">
+        <h4>About Us</h4>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dicta debitis inventore exercitationem ipsa tempora
+            officiis beatae fugiat excepturi ex. <br> Illum non dolorem voluptates qui numquam.</p>
+        <div class="icon">
+            <i class="ri-twitter-line"></i>
+            <i class="ri-instagram-line"></i>
+            <i class="ri-linkedin-fill"></i>
+            <i class="ri-facebook-circle-line"></i>
+        </div>
+    </section>
+
+
+
+
+    <script>
+        var navLinks = document.getElementById('navLinks');
+
+        function showMenu() {
+            navLinks.style.right = "0";
+        }
+        function hideMenu() {
+            navLinks.style.right = "-200px";
+        }
+    </script>
+
+</body>
+
+</html>
